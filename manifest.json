@@ -1,0 +1,82 @@
+{
+  "mapId": "forest",
+  "name": "Forest Explorer",
+  "version": "1.0.0",
+  "license": "CC0 1.0 (KayKit Forest Nature Pack)",
+  "author": "Kay Lousberg",
+  "website": "https://kaylousberg.com",
+  "models": [
+    {
+      "id": "tree_1_a_color1",
+      "name": "Tree 1 A Color1",
+      "path": "maps/forest/models/Tree_1_A_Color1.gltf",
+      "files": [
+        "maps/forest/models/Tree_1_A_Color1.gltf",
+        "maps/forest/models/Tree_1_A_Color1.bin",
+        "maps/forest/models/forest_texture.png"
+      ],
+      "targetHeight": 5.2,
+      "kind": "tree"
+    },
+    {
+      "id": "tree_2_a_color1",
+      "name": "Tree 2 A Color1",
+      "path": "maps/forest/models/Tree_2_A_Color1.gltf",
+      "files": [
+        "maps/forest/models/Tree_2_A_Color1.gltf",
+        "maps/forest/models/Tree_2_A_Color1.bin",
+        "maps/forest/models/forest_texture.png"
+      ],
+      "targetHeight": 5.8,
+      "kind": "tree"
+    },
+    {
+      "id": "tree_3_a_color1",
+      "name": "Tree 3 A Color1",
+      "path": "maps/forest/models/Tree_3_A_Color1.gltf",
+      "files": [
+        "maps/forest/models/Tree_3_A_Color1.gltf",
+        "maps/forest/models/Tree_3_A_Color1.bin",
+        "maps/forest/models/forest_texture.png"
+      ],
+      "targetHeight": 4.8,
+      "kind": "tree"
+    },
+    {
+      "id": "bush_1_a_color1",
+      "name": "Bush 1 A Color1",
+      "path": "maps/forest/models/Bush_1_A_Color1.gltf",
+      "files": [
+        "maps/forest/models/Bush_1_A_Color1.gltf",
+        "maps/forest/models/Bush_1_A_Color1.bin",
+        "maps/forest/models/forest_texture.png"
+      ],
+      "targetHeight": 1.1,
+      "kind": "bush"
+    },
+    {
+      "id": "rock_1_a_color1",
+      "name": "Rock 1 A Color1",
+      "path": "maps/forest/models/Rock_1_A_Color1.gltf",
+      "files": [
+        "maps/forest/models/Rock_1_A_Color1.gltf",
+        "maps/forest/models/Rock_1_A_Color1.bin",
+        "maps/forest/models/forest_texture.png"
+      ],
+      "targetHeight": 0.9,
+      "kind": "rock"
+    },
+    {
+      "id": "grass_1_a_color1",
+      "name": "Grass 1 A Color1",
+      "path": "maps/forest/models/Grass_1_A_Color1.gltf",
+      "files": [
+        "maps/forest/models/Grass_1_A_Color1.gltf",
+        "maps/forest/models/Grass_1_A_Color1.bin",
+        "maps/forest/models/forest_texture.png"
+      ],
+      "targetHeight": 0.55,
+      "kind": "grass"
+    }
+  ]
+}
