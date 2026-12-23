@@ -1,7 +1,7 @@
 {
   "mapId": "forest",
   "name": "The Wilds",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "license": "CC0 1.0 (Quaternius Stylized Nature, Medieval Village and Fantasy Props MegaKits; KayKit Adventurers)",
   "author": "Quaternius, Kay Lousberg",
   "website": "https://quaternius.com",
@@ -721,6 +721,36 @@
         "maps/village/Bag.bin",
         "maps/village/T_Trim_Cloth_BaseColor.png",
         "maps/village/T_Trim_Furniture_BaseColor.png"
+      ]
+    }
+  ],
+  "villagers": [
+    {
+      "id": "Mage",
+      "path": "characters/Mage.glb",
+      "files": [
+        "characters/Mage.glb"
+      ]
+    },
+    {
+      "id": "Barbarian",
+      "path": "characters/Barbarian.glb",
+      "files": [
+        "characters/Barbarian.glb"
+      ]
+    },
+    {
+      "id": "Rogue_Hooded",
+      "path": "characters/Rogue_Hooded.glb",
+      "files": [
+        "characters/Rogue_Hooded.glb"
+      ]
+    },
+    {
+      "id": "Rogue",
+      "path": "characters/Rogue.glb",
+      "files": [
+        "characters/Rogue.glb"
       ]
     }
   ]
