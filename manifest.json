@@ -1,7 +1,7 @@
 {
   "mapId": "forest",
   "name": "Forest Explorer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "CC0 1.0 (KayKit Forest Nature Pack)",
   "author": "Kay Lousberg",
   "website": "https://kaylousberg.com",
@@ -77,6 +77,43 @@
       ],
       "targetHeight": 0.55,
       "kind": "grass"
+    }
+  ],
+  "characters": [
+    {
+      "id": "knight",
+      "name": "Knight",
+      "path": "characters/Knight.glb",
+      "files": [
+        "characters/Knight.glb"
+      ],
+      "show": [
+        "1H_Sword",
+        "Round_Shield"
+      ]
+    },
+    {
+      "id": "mage",
+      "name": "Mage",
+      "path": "characters/Mage.glb",
+      "files": [
+        "characters/Mage.glb"
+      ],
+      "show": [
+        "2H_Staff"
+      ]
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue",
+      "path": "characters/Rogue.glb",
+      "files": [
+        "characters/Rogue.glb"
+      ],
+      "show": [
+        "Knife",
+        "Knife_Offhand"
+      ]
     }
   ]
 }
