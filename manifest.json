@@ -1,7 +1,7 @@
 {
   "mapId": "forest",
   "name": "The Wilds",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "license": "CC0 1.0 (Quaternius Stylized Nature, Medieval Village and Fantasy Props MegaKits; KayKit Adventurers)",
   "author": "Quaternius, Kay Lousberg",
   "website": "https://quaternius.com",
@@ -252,9 +252,9 @@
     {
       "id": "knight",
       "name": "Knight",
-      "path": "characters/Knight.glb",
+      "path": "combat/Knight.glb",
       "files": [
-        "characters/Knight.glb"
+        "combat/Knight.glb"
       ],
       "show": [
         "1H_Sword",
@@ -264,9 +264,9 @@
     {
       "id": "mage",
       "name": "Mage",
-      "path": "characters/Mage.glb",
+      "path": "combat/Mage.glb",
       "files": [
-        "characters/Mage.glb"
+        "combat/Mage.glb"
       ],
       "show": [
         "2H_Staff"
@@ -275,9 +275,9 @@
     {
       "id": "rogue",
       "name": "Rogue",
-      "path": "characters/Rogue.glb",
+      "path": "combat/Rogue.glb",
       "files": [
-        "characters/Rogue.glb"
+        "combat/Rogue.glb"
       ],
       "show": [
         "Knife",
@@ -727,30 +727,82 @@
   "villagers": [
     {
       "id": "Mage",
-      "path": "characters/Mage.glb",
+      "path": "combat/Villager_Mage.glb",
       "files": [
-        "characters/Mage.glb"
+        "combat/Villager_Mage.glb"
       ]
     },
     {
       "id": "Barbarian",
-      "path": "characters/Barbarian.glb",
+      "path": "combat/Villager_Barbarian.glb",
       "files": [
-        "characters/Barbarian.glb"
+        "combat/Villager_Barbarian.glb"
       ]
     },
     {
       "id": "Rogue_Hooded",
-      "path": "characters/Rogue_Hooded.glb",
+      "path": "combat/Villager_Rogue_Hooded.glb",
       "files": [
-        "characters/Rogue_Hooded.glb"
+        "combat/Villager_Rogue_Hooded.glb"
       ]
     },
     {
       "id": "Rogue",
-      "path": "characters/Rogue.glb",
+      "path": "combat/Villager_Rogue.glb",
       "files": [
-        "characters/Rogue.glb"
+        "combat/Villager_Rogue.glb"
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "id": "Minion",
+      "path": "combat/Skeleton_Minion.glb",
+      "files": [
+        "combat/Skeleton_Minion.glb"
+      ]
+    },
+    {
+      "id": "Warrior",
+      "path": "combat/Skeleton_Warrior.glb",
+      "files": [
+        "combat/Skeleton_Warrior.glb"
+      ]
+    },
+    {
+      "id": "Rogue",
+      "path": "combat/Skeleton_Rogue.glb",
+      "files": [
+        "combat/Skeleton_Rogue.glb"
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "id": "Blade",
+      "path": "combat/Skeleton_Blade.gltf",
+      "files": [
+        "combat/Skeleton_Blade.gltf",
+        "combat/Skeleton_Blade.bin",
+        "combat/skeleton_texture.png"
+      ]
+    },
+    {
+      "id": "Axe",
+      "path": "combat/Skeleton_Axe.gltf",
+      "files": [
+        "combat/Skeleton_Axe.gltf",
+        "combat/Skeleton_Axe.bin",
+        "combat/skeleton_texture.png"
+      ]
+    },
+    {
+      "id": "Shield_Small_A",
+      "path": "combat/Skeleton_Shield_Small_A.gltf",
+      "files": [
+        "combat/Skeleton_Shield_Small_A.gltf",
+        "combat/Skeleton_Shield_Small_A.bin",
+        "combat/skeleton_texture.png"
       ]
     }
   ]
