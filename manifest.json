@@ -1,7 +1,7 @@
 {
   "mapId": "forest",
   "name": "The Wilds",
-  "version": "6.0.0",
+  "version": "7.0.0",
   "license": "CC0 1.0 (Quaternius Stylized Nature, Medieval Village and Fantasy Props MegaKits; KayKit Adventurers)",
   "author": "Quaternius, Kay Lousberg",
   "website": "https://quaternius.com",
@@ -283,6 +283,42 @@
         "Knife",
         "Knife_Offhand"
       ]
+    },
+    {
+      "id": "warden",
+      "name": "Warden",
+      "kind": "knight",
+      "attack": "Slash",
+      "scale": 1.15,
+      "path": "heroes/warden.glb",
+      "files": [
+        "heroes/warden.glb"
+      ],
+      "show": []
+    },
+    {
+      "id": "seer",
+      "name": "Seer",
+      "kind": "mage",
+      "attack": "Cast",
+      "scale": 1.15,
+      "path": "heroes/seer.glb",
+      "files": [
+        "heroes/seer.glb"
+      ],
+      "show": []
+    },
+    {
+      "id": "stalker",
+      "name": "Stalker",
+      "kind": "rogue",
+      "attack": "Slash",
+      "scale": 1.15,
+      "path": "heroes/stalker.glb",
+      "files": [
+        "heroes/stalker.glb"
+      ],
+      "show": []
     }
   ],
   "village": [
