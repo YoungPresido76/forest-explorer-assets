@@ -1,7 +1,7 @@
 {
   "mapId": "forest",
   "name": "The Wilds",
-  "version": "7.0.0",
+  "version": "8.0.0",
   "license": "CC0 1.0 (Quaternius Stylized Nature, Medieval Village and Fantasy Props MegaKits; KayKit Adventurers)",
   "author": "Quaternius, Kay Lousberg",
   "website": "https://quaternius.com",
@@ -772,31 +772,35 @@
   "villagers": [
     {
       "id": "Mage",
-      "path": "combat/Villager_Mage.glb",
+      "path": "villagers/maren.glb",
       "files": [
-        "combat/Villager_Mage.glb"
-      ]
+        "villagers/maren.glb"
+      ],
+      "scale": 1.12
     },
     {
       "id": "Barbarian",
-      "path": "combat/Villager_Barbarian.glb",
+      "path": "villagers/borin.glb",
       "files": [
-        "combat/Villager_Barbarian.glb"
-      ]
+        "villagers/borin.glb"
+      ],
+      "scale": 1.12
     },
     {
       "id": "Rogue_Hooded",
-      "path": "combat/Villager_Rogue_Hooded.glb",
+      "path": "villagers/ilsa.glb",
       "files": [
-        "combat/Villager_Rogue_Hooded.glb"
-      ]
+        "villagers/ilsa.glb"
+      ],
+      "scale": 1.12
     },
     {
       "id": "Rogue",
-      "path": "combat/Villager_Rogue.glb",
+      "path": "villagers/tam.glb",
       "files": [
-        "combat/Villager_Rogue.glb"
-      ]
+        "villagers/tam.glb"
+      ],
+      "scale": 1.12
     }
   ],
   "enemies": [
