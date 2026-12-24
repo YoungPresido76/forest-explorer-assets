@@ -1,7 +1,7 @@
 {
   "mapId": "forest",
   "name": "The Wilds",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "license": "CC0 1.0 (Quaternius Stylized Nature, Medieval Village and Fantasy Props MegaKits; KayKit Adventurers)",
   "author": "Quaternius, Kay Lousberg",
   "website": "https://quaternius.com",
@@ -721,6 +721,15 @@
         "maps/village/Bag.bin",
         "maps/village/T_Trim_Cloth_BaseColor.png",
         "maps/village/T_Trim_Furniture_BaseColor.png"
+      ]
+    },
+    {
+      "id": "Lantern_Wall",
+      "path": "maps/village/Lantern_Wall.gltf",
+      "files": [
+        "maps/village/Lantern_Wall.gltf",
+        "maps/village/Lantern_Wall.bin",
+        "maps/village/T_Trim_Metal_BaseColor.png"
       ]
     }
   ],
