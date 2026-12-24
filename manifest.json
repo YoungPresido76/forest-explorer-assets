@@ -1,7 +1,7 @@
 {
   "mapId": "forest",
   "name": "The Wilds",
-  "version": "8.0.0",
+  "version": "9.0.0",
   "license": "CC0 1.0 (Quaternius Stylized Nature, Medieval Village and Fantasy Props MegaKits; KayKit Adventurers)",
   "author": "Quaternius, Kay Lousberg",
   "website": "https://quaternius.com",
@@ -805,54 +805,40 @@
   ],
   "enemies": [
     {
-      "id": "Minion",
-      "path": "combat/Skeleton_Minion.glb",
+      "id": "orc_raider",
+      "path": "foes/orc_raider.glb",
       "files": [
-        "combat/Skeleton_Minion.glb"
+        "foes/orc_raider.glb"
       ]
     },
     {
-      "id": "Warrior",
-      "path": "combat/Skeleton_Warrior.glb",
+      "id": "orc_brute",
+      "path": "foes/orc_brute.glb",
       "files": [
-        "combat/Skeleton_Warrior.glb"
+        "foes/orc_brute.glb"
       ]
     },
     {
-      "id": "Rogue",
-      "path": "combat/Skeleton_Rogue.glb",
+      "id": "dead_man",
+      "path": "foes/dead_man.glb",
       "files": [
-        "combat/Skeleton_Rogue.glb"
+        "foes/dead_man.glb"
+      ]
+    },
+    {
+      "id": "dead_woman",
+      "path": "foes/dead_woman.glb",
+      "files": [
+        "foes/dead_woman.glb"
+      ]
+    },
+    {
+      "id": "wolf",
+      "path": "foes/wolf.gltf",
+      "files": [
+        "foes/wolf.gltf"
       ]
     }
   ],
-  "weapons": [
-    {
-      "id": "Blade",
-      "path": "combat/Skeleton_Blade.gltf",
-      "files": [
-        "combat/Skeleton_Blade.gltf",
-        "combat/Skeleton_Blade.bin",
-        "combat/skeleton_texture.png"
-      ]
-    },
-    {
-      "id": "Axe",
-      "path": "combat/Skeleton_Axe.gltf",
-      "files": [
-        "combat/Skeleton_Axe.gltf",
-        "combat/Skeleton_Axe.bin",
-        "combat/skeleton_texture.png"
-      ]
-    },
-    {
-      "id": "Shield_Small_A",
-      "path": "combat/Skeleton_Shield_Small_A.gltf",
-      "files": [
-        "combat/Skeleton_Shield_Small_A.gltf",
-        "combat/Skeleton_Shield_Small_A.bin",
-        "combat/skeleton_texture.png"
-      ]
-    }
-  ]
+  "weapons": []
 }
