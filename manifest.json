@@ -1,970 +1,1010 @@
 {
-  "mapId": "forest",
-  "name": "The Wilds",
-  "version": "9.0.0",
-  "license": "CC0 1.0 (Quaternius Stylized Nature, Medieval Village and Fantasy Props MegaKits; KayKit Adventurers)",
-  "author": "Quaternius, Kay Lousberg",
-  "website": "https://quaternius.com",
-  "models": [
-    {
-      "id": "CommonTree_1",
-      "path": "maps/wilds/CommonTree_1.gltf",
-      "files": [
-        "maps/wilds/CommonTree_1.gltf",
-        "maps/wilds/CommonTree_1.bin",
-        "maps/wilds/Bark_NormalTree.png",
-        "maps/wilds/Leaves_NormalTree_C.png"
-      ],
-      "targetHeight": 7
-    },
-    {
-      "id": "CommonTree_3",
-      "path": "maps/wilds/CommonTree_3.gltf",
-      "files": [
-        "maps/wilds/CommonTree_3.gltf",
-        "maps/wilds/CommonTree_3.bin",
-        "maps/wilds/Bark_NormalTree.png",
-        "maps/wilds/Leaves_NormalTree_C.png"
-      ],
-      "targetHeight": 8.5
-    },
-    {
-      "id": "CommonTree_5",
-      "path": "maps/wilds/CommonTree_5.gltf",
-      "files": [
-        "maps/wilds/CommonTree_5.gltf",
-        "maps/wilds/CommonTree_5.bin",
-        "maps/wilds/Bark_NormalTree.png",
-        "maps/wilds/Leaves_NormalTree_C.png"
-      ],
-      "targetHeight": 6.5
-    },
-    {
-      "id": "Pine_1",
-      "path": "maps/wilds/Pine_1.gltf",
-      "files": [
-        "maps/wilds/Pine_1.gltf",
-        "maps/wilds/Pine_1.bin",
-        "maps/wilds/Bark_NormalTree.png",
-        "maps/wilds/Leaf_Pine_C.png"
-      ],
-      "targetHeight": 8
-    },
-    {
-      "id": "Pine_2",
-      "path": "maps/wilds/Pine_2.gltf",
-      "files": [
-        "maps/wilds/Pine_2.gltf",
-        "maps/wilds/Pine_2.bin",
-        "maps/wilds/Bark_NormalTree.png",
-        "maps/wilds/Leaf_Pine_C.png"
-      ],
-      "targetHeight": 8.5
-    },
-    {
-      "id": "Pine_5",
-      "path": "maps/wilds/Pine_5.gltf",
-      "files": [
-        "maps/wilds/Pine_5.gltf",
-        "maps/wilds/Pine_5.bin",
-        "maps/wilds/Bark_NormalTree.png",
-        "maps/wilds/Leaf_Pine_C.png"
-      ],
-      "targetHeight": 9.5
-    },
-    {
-      "id": "TwistedTree_1",
-      "path": "maps/wilds/TwistedTree_1.gltf",
-      "files": [
-        "maps/wilds/TwistedTree_1.gltf",
-        "maps/wilds/TwistedTree_1.bin",
-        "maps/wilds/Bark_TwistedTree.png",
-        "maps/wilds/Leaves_TwistedTree_C.png"
-      ],
-      "targetHeight": 10
-    },
-    {
-      "id": "TwistedTree_3",
-      "path": "maps/wilds/TwistedTree_3.gltf",
-      "files": [
-        "maps/wilds/TwistedTree_3.gltf",
-        "maps/wilds/TwistedTree_3.bin",
-        "maps/wilds/Bark_TwistedTree.png",
-        "maps/wilds/Leaves_TwistedTree_C.png"
-      ],
-      "targetHeight": 9
-    },
-    {
-      "id": "DeadTree_1",
-      "path": "maps/wilds/DeadTree_1.gltf",
-      "files": [
-        "maps/wilds/DeadTree_1.gltf",
-        "maps/wilds/DeadTree_1.bin",
-        "maps/wilds/Bark_DeadTree.png"
-      ],
-      "targetHeight": 6.5
-    },
-    {
-      "id": "DeadTree_3",
-      "path": "maps/wilds/DeadTree_3.gltf",
-      "files": [
-        "maps/wilds/DeadTree_3.gltf",
-        "maps/wilds/DeadTree_3.bin",
-        "maps/wilds/Bark_DeadTree.png"
-      ],
-      "targetHeight": 8
-    },
-    {
-      "id": "Bush_Common",
-      "path": "maps/wilds/Bush_Common.gltf",
-      "files": [
-        "maps/wilds/Bush_Common.gltf",
-        "maps/wilds/Bush_Common.bin",
-        "maps/wilds/Leaves_TwistedTree_C.png"
-      ],
-      "targetHeight": 1.2
-    },
-    {
-      "id": "Bush_Common_Flowers",
-      "path": "maps/wilds/Bush_Common_Flowers.gltf",
-      "files": [
-        "maps/wilds/Bush_Common_Flowers.gltf",
-        "maps/wilds/Bush_Common_Flowers.bin",
-        "maps/wilds/Leaves_NormalTree_C.png",
-        "maps/wilds/Flowers.png"
-      ],
-      "targetHeight": 1.2
-    },
-    {
-      "id": "Fern_1",
-      "path": "maps/wilds/Fern_1.gltf",
-      "files": [
-        "maps/wilds/Fern_1.gltf",
-        "maps/wilds/Fern_1.bin",
-        "maps/wilds/Leaves.png"
-      ],
-      "targetHeight": 0.8
-    },
-    {
-      "id": "Grass_Common_Short",
-      "path": "maps/wilds/Grass_Common_Short.gltf",
-      "files": [
-        "maps/wilds/Grass_Common_Short.gltf",
-        "maps/wilds/Grass_Common_Short.bin",
-        "maps/wilds/Grass.png"
-      ],
-      "targetHeight": 0.5
-    },
-    {
-      "id": "Grass_Wispy_Tall",
-      "path": "maps/wilds/Grass_Wispy_Tall.gltf",
-      "files": [
-        "maps/wilds/Grass_Wispy_Tall.gltf",
-        "maps/wilds/Grass_Wispy_Tall.bin",
-        "maps/wilds/Grass.png"
-      ],
-      "targetHeight": 0.9
-    },
-    {
-      "id": "Flower_3_Group",
-      "path": "maps/wilds/Flower_3_Group.gltf",
-      "files": [
-        "maps/wilds/Flower_3_Group.gltf",
-        "maps/wilds/Flower_3_Group.bin",
-        "maps/wilds/Leaves.png",
-        "maps/wilds/Flowers.png"
-      ],
-      "targetHeight": 0.8
-    },
-    {
-      "id": "Flower_4_Group",
-      "path": "maps/wilds/Flower_4_Group.gltf",
-      "files": [
-        "maps/wilds/Flower_4_Group.gltf",
-        "maps/wilds/Flower_4_Group.bin",
-        "maps/wilds/Leaves.png",
-        "maps/wilds/Flowers.png"
-      ],
-      "targetHeight": 0.9
-    },
-    {
-      "id": "Mushroom_Common",
-      "path": "maps/wilds/Mushroom_Common.gltf",
-      "files": [
-        "maps/wilds/Mushroom_Common.gltf",
-        "maps/wilds/Mushroom_Common.bin",
-        "maps/wilds/Mushrooms.png"
-      ],
-      "targetHeight": 0.45
-    },
-    {
-      "id": "Mushroom_Laetiporus",
-      "path": "maps/wilds/Mushroom_Laetiporus.gltf",
-      "files": [
-        "maps/wilds/Mushroom_Laetiporus.gltf",
-        "maps/wilds/Mushroom_Laetiporus.bin",
-        "maps/wilds/Mushrooms.png"
-      ],
-      "targetHeight": 0.6
-    },
-    {
-      "id": "Rock_Medium_1",
-      "path": "maps/wilds/Rock_Medium_1.gltf",
-      "files": [
-        "maps/wilds/Rock_Medium_1.gltf",
-        "maps/wilds/Rock_Medium_1.bin",
-        "maps/wilds/Rocks_Diffuse.png"
-      ],
-      "targetHeight": 1.5
-    },
-    {
-      "id": "Rock_Medium_2",
-      "path": "maps/wilds/Rock_Medium_2.gltf",
-      "files": [
-        "maps/wilds/Rock_Medium_2.gltf",
-        "maps/wilds/Rock_Medium_2.bin",
-        "maps/wilds/Rocks_Diffuse.png"
-      ],
-      "targetHeight": 1.1
-    },
-    {
-      "id": "Rock_Medium_3",
-      "path": "maps/wilds/Rock_Medium_3.gltf",
-      "files": [
-        "maps/wilds/Rock_Medium_3.gltf",
-        "maps/wilds/Rock_Medium_3.bin",
-        "maps/wilds/Rocks_Diffuse.png"
-      ],
-      "targetHeight": 2.2
-    },
-    {
-      "id": "Plant_1_Big",
-      "path": "maps/wilds/Plant_1_Big.gltf",
-      "files": [
-        "maps/wilds/Plant_1_Big.gltf",
-        "maps/wilds/Plant_1_Big.bin",
-        "maps/wilds/Leaves.png"
-      ],
-      "targetHeight": 1.3
-    }
-  ],
-  "characters": [
-    {
-      "id": "knight",
-      "name": "Knight",
-      "path": "combat/Knight.glb",
-      "files": [
-        "combat/Knight.glb"
-      ],
-      "show": [
-        "1H_Sword",
-        "Round_Shield"
-      ]
-    },
-    {
-      "id": "mage",
-      "name": "Mage",
-      "path": "combat/Mage.glb",
-      "files": [
-        "combat/Mage.glb"
-      ],
-      "show": [
-        "2H_Staff"
-      ]
-    },
-    {
-      "id": "rogue",
-      "name": "Rogue",
-      "path": "combat/Rogue.glb",
-      "files": [
-        "combat/Rogue.glb"
-      ],
-      "show": [
-        "Knife",
-        "Knife_Offhand"
-      ]
-    },
-    {
-      "id": "warden",
-      "name": "Warden",
-      "kind": "knight",
-      "attack": "Slash",
-      "scale": 1.15,
-      "path": "heroes/warden.glb",
-      "files": [
-        "heroes/warden.glb"
-      ],
-      "show": []
-    },
-    {
-      "id": "seer",
-      "name": "Seer",
-      "kind": "mage",
-      "attack": "Cast",
-      "scale": 1.15,
-      "path": "heroes/seer.glb",
-      "files": [
-        "heroes/seer.glb"
-      ],
-      "show": []
-    },
-    {
-      "id": "stalker",
-      "name": "Stalker",
-      "kind": "rogue",
-      "attack": "Slash",
-      "scale": 1.15,
-      "path": "heroes/stalker.glb",
-      "files": [
-        "heroes/stalker.glb"
-      ],
-      "show": []
-    }
-  ],
-  "village": [
-    {
-      "id": "Wall_Plaster_Straight",
-      "path": "maps/village/Wall_Plaster_Straight.gltf",
-      "files": [
-        "maps/village/Wall_Plaster_Straight.gltf",
-        "maps/village/Wall_Plaster_Straight.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Wall_Plaster_Window_Wide_Round",
-      "path": "maps/village/Wall_Plaster_Window_Wide_Round.gltf",
-      "files": [
-        "maps/village/Wall_Plaster_Window_Wide_Round.gltf",
-        "maps/village/Wall_Plaster_Window_Wide_Round.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png",
-        "maps/village/T_Brick_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Wall_Plaster_Door_Round",
-      "path": "maps/village/Wall_Plaster_Door_Round.gltf",
-      "files": [
-        "maps/village/Wall_Plaster_Door_Round.gltf",
-        "maps/village/Wall_Plaster_Door_Round.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png",
-        "maps/village/T_RockTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Wall_UnevenBrick_Straight",
-      "path": "maps/village/Wall_UnevenBrick_Straight.gltf",
-      "files": [
-        "maps/village/Wall_UnevenBrick_Straight.gltf",
-        "maps/village/Wall_UnevenBrick_Straight.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png",
-        "maps/village/T_UnevenBrick_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Wall_UnevenBrick_Window_Wide_Round",
-      "path": "maps/village/Wall_UnevenBrick_Window_Wide_Round.gltf",
-      "files": [
-        "maps/village/Wall_UnevenBrick_Window_Wide_Round.gltf",
-        "maps/village/Wall_UnevenBrick_Window_Wide_Round.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png",
-        "maps/village/T_UnevenBrick_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Wall_UnevenBrick_Door_Round",
-      "path": "maps/village/Wall_UnevenBrick_Door_Round.gltf",
-      "files": [
-        "maps/village/Wall_UnevenBrick_Door_Round.gltf",
-        "maps/village/Wall_UnevenBrick_Door_Round.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png",
-        "maps/village/T_UnevenBrick_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Wall_Plaster_WoodGrid",
-      "path": "maps/village/Wall_Plaster_WoodGrid.gltf",
-      "files": [
-        "maps/village/Wall_Plaster_WoodGrid.gltf",
-        "maps/village/Wall_Plaster_WoodGrid.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Corner_Exterior_Wood",
-      "path": "maps/village/Corner_Exterior_Wood.gltf",
-      "files": [
-        "maps/village/Corner_Exterior_Wood.gltf",
-        "maps/village/Corner_Exterior_Wood.bin",
-        "maps/village/T_WoodTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "DoorFrame_Round_WoodDark",
-      "path": "maps/village/DoorFrame_Round_WoodDark.gltf",
-      "files": [
-        "maps/village/DoorFrame_Round_WoodDark.gltf",
-        "maps/village/DoorFrame_Round_WoodDark.bin",
-        "maps/village/T_WoodTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Door_1_Round",
-      "path": "maps/village/Door_1_Round.gltf",
-      "files": [
-        "maps/village/Door_1_Round.gltf",
-        "maps/village/Door_1_Round.bin",
-        "maps/village/T_WoodTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Window_Wide_Round1",
-      "path": "maps/village/Window_Wide_Round1.gltf",
-      "files": [
-        "maps/village/Window_Wide_Round1.gltf",
-        "maps/village/Window_Wide_Round1.bin",
-        "maps/village/T_WoodTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Floor_WoodLight",
-      "path": "maps/village/Floor_WoodLight.gltf",
-      "files": [
-        "maps/village/Floor_WoodLight.gltf",
-        "maps/village/Floor_WoodLight.bin",
-        "maps/village/T_WoodTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Floor_UnevenBrick",
-      "path": "maps/village/Floor_UnevenBrick.gltf",
-      "files": [
-        "maps/village/Floor_UnevenBrick.gltf",
-        "maps/village/Floor_UnevenBrick.bin",
-        "maps/village/T_UnevenBrick_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Roof_RoundTiles_4x4",
-      "path": "maps/village/Roof_RoundTiles_4x4.gltf",
-      "files": [
-        "maps/village/Roof_RoundTiles_4x4.gltf",
-        "maps/village/Roof_RoundTiles_4x4.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_RoundTiles_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Roof_RoundTiles_4x6",
-      "path": "maps/village/Roof_RoundTiles_4x6.gltf",
-      "files": [
-        "maps/village/Roof_RoundTiles_4x6.gltf",
-        "maps/village/Roof_RoundTiles_4x6.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_RoundTiles_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Roof_RoundTiles_6x6",
-      "path": "maps/village/Roof_RoundTiles_6x6.gltf",
-      "files": [
-        "maps/village/Roof_RoundTiles_6x6.gltf",
-        "maps/village/Roof_RoundTiles_6x6.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_RoundTiles_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Roof_RoundTiles_6x8",
-      "path": "maps/village/Roof_RoundTiles_6x8.gltf",
-      "files": [
-        "maps/village/Roof_RoundTiles_6x8.gltf",
-        "maps/village/Roof_RoundTiles_6x8.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_RoundTiles_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Roof_Front_Brick4",
-      "path": "maps/village/Roof_Front_Brick4.gltf",
-      "files": [
-        "maps/village/Roof_Front_Brick4.gltf",
-        "maps/village/Roof_Front_Brick4.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Roof_Front_Brick6",
-      "path": "maps/village/Roof_Front_Brick6.gltf",
-      "files": [
-        "maps/village/Roof_Front_Brick6.gltf",
-        "maps/village/Roof_Front_Brick6.bin",
-        "maps/village/T_WoodTrim_BaseColor.png",
-        "maps/village/T_Plaster_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Prop_Chimney",
-      "path": "maps/village/Prop_Chimney.gltf",
-      "files": [
-        "maps/village/Prop_Chimney.gltf",
-        "maps/village/Prop_Chimney.bin",
-        "maps/village/T_RockTrim_BaseColor.png",
-        "maps/village/T_Brick_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Prop_Wagon",
-      "path": "maps/village/Prop_Wagon.gltf",
-      "files": [
-        "maps/village/Prop_Wagon.gltf",
-        "maps/village/Prop_Wagon.bin",
-        "maps/village/T_WoodTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Prop_WoodenFence_Single",
-      "path": "maps/village/Prop_WoodenFence_Single.gltf",
-      "files": [
-        "maps/village/Prop_WoodenFence_Single.gltf",
-        "maps/village/Prop_WoodenFence_Single.bin",
-        "maps/village/T_WoodTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Prop_Crate",
-      "path": "maps/village/Prop_Crate.gltf",
-      "files": [
-        "maps/village/Prop_Crate.gltf",
-        "maps/village/Prop_Crate.bin",
-        "maps/village/T_WoodTrim_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Bed_Twin1",
-      "path": "maps/village/Bed_Twin1.gltf",
-      "files": [
-        "maps/village/Bed_Twin1.gltf",
-        "maps/village/Bed_Twin1.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Cloth_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Table_Large",
-      "path": "maps/village/Table_Large.gltf",
-      "files": [
-        "maps/village/Table_Large.gltf",
-        "maps/village/Table_Large.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Chair_1",
-      "path": "maps/village/Chair_1.gltf",
-      "files": [
-        "maps/village/Chair_1.gltf",
-        "maps/village/Chair_1.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Stool",
-      "path": "maps/village/Stool.gltf",
-      "files": [
-        "maps/village/Stool.gltf",
-        "maps/village/Stool.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Bench",
-      "path": "maps/village/Bench.gltf",
-      "files": [
-        "maps/village/Bench.gltf",
-        "maps/village/Bench.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Bookcase_2",
-      "path": "maps/village/Bookcase_2.gltf",
-      "files": [
-        "maps/village/Bookcase_2.gltf",
-        "maps/village/Bookcase_2.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Cabinet",
-      "path": "maps/village/Cabinet.gltf",
-      "files": [
-        "maps/village/Cabinet.gltf",
-        "maps/village/Cabinet.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Chest_Wood",
-      "path": "maps/village/Chest_Wood.gltf",
-      "files": [
-        "maps/village/Chest_Wood.gltf",
-        "maps/village/Chest_Wood.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Barrel",
-      "path": "maps/village/Barrel.gltf",
-      "files": [
-        "maps/village/Barrel.gltf",
-        "maps/village/Barrel.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Barrel_Apples",
-      "path": "maps/village/Barrel_Apples.gltf",
-      "files": [
-        "maps/village/Barrel_Apples.gltf",
-        "maps/village/Barrel_Apples.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Props_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Cauldron",
-      "path": "maps/village/Cauldron.gltf",
-      "files": [
-        "maps/village/Cauldron.gltf",
-        "maps/village/Cauldron.bin",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Anvil_Log",
-      "path": "maps/village/Anvil_Log.gltf",
-      "files": [
-        "maps/village/Anvil_Log.gltf",
-        "maps/village/Anvil_Log.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Props_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Workbench",
-      "path": "maps/village/Workbench.gltf",
-      "files": [
-        "maps/village/Workbench.gltf",
-        "maps/village/Workbench.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "WeaponStand",
-      "path": "maps/village/WeaponStand.gltf",
-      "files": [
-        "maps/village/WeaponStand.gltf",
-        "maps/village/WeaponStand.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Stall_Empty",
-      "path": "maps/village/Stall_Empty.gltf",
-      "files": [
-        "maps/village/Stall_Empty.gltf",
-        "maps/village/Stall_Empty.bin",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Cloth_BaseColor.png"
-      ]
-    },
-    {
-      "id": "FarmCrate_Apple",
-      "path": "maps/village/FarmCrate_Apple.gltf",
-      "files": [
-        "maps/village/FarmCrate_Apple.gltf",
-        "maps/village/FarmCrate_Apple.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Props_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Nightstand_Shelf",
-      "path": "maps/village/Nightstand_Shelf.gltf",
-      "files": [
-        "maps/village/Nightstand_Shelf.gltf",
-        "maps/village/Nightstand_Shelf.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png"
-      ]
-    },
-    {
-      "id": "CandleStick_Triple",
-      "path": "maps/village/CandleStick_Triple.gltf",
-      "files": [
-        "maps/village/CandleStick_Triple.gltf",
-        "maps/village/CandleStick_Triple.bin",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Props_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Mug",
-      "path": "maps/village/Mug.gltf",
-      "files": [
-        "maps/village/Mug.gltf",
-        "maps/village/Mug.bin",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Furniture_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Table_Plate",
-      "path": "maps/village/Table_Plate.gltf",
-      "files": [
-        "maps/village/Table_Plate.gltf",
-        "maps/village/Table_Plate.bin",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Bag",
-      "path": "maps/village/Bag.gltf",
-      "files": [
-        "maps/village/Bag.gltf",
-        "maps/village/Bag.bin",
-        "maps/village/T_Trim_Cloth_BaseColor.png",
-        "maps/village/T_Trim_Furniture_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Lantern_Wall",
-      "path": "maps/village/Lantern_Wall.gltf",
-      "files": [
-        "maps/village/Lantern_Wall.gltf",
-        "maps/village/Lantern_Wall.bin",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Bucket_Wooden_1",
-      "path": "maps/village/Bucket_Wooden_1.gltf",
-      "files": [
-        "maps/village/Bucket_Wooden_1.gltf",
-        "maps/village/Bucket_Wooden_1.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Crate_Wooden",
-      "path": "maps/village/Crate_Wooden.gltf",
-      "files": [
-        "maps/village/Crate_Wooden.gltf",
-        "maps/village/Crate_Wooden.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "FarmCrate_Carrot",
-      "path": "maps/village/FarmCrate_Carrot.gltf",
-      "files": [
-        "maps/village/FarmCrate_Carrot.gltf",
-        "maps/village/FarmCrate_Carrot.bin",
-        "maps/village/T_Trim_Props_BaseColor.png",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Dummy",
-      "path": "maps/village/Dummy.gltf",
-      "files": [
-        "maps/village/Dummy.gltf",
-        "maps/village/Dummy.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Cloth_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Stall_Cart_Empty",
-      "path": "maps/village/Stall_Cart_Empty.gltf",
-      "files": [
-        "maps/village/Stall_Cart_Empty.gltf",
-        "maps/village/Stall_Cart_Empty.bin",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Cloth_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Banner_1",
-      "path": "maps/village/Banner_1.gltf",
-      "files": [
-        "maps/village/Banner_1.gltf",
-        "maps/village/Banner_1.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png",
-        "maps/village/T_Trim_Metal_BaseColor.png",
-        "maps/village/T_Trim_Cloth_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Rope_1",
-      "path": "maps/village/Rope_1.gltf",
-      "files": [
-        "maps/village/Rope_1.gltf",
-        "maps/village/Rope_1.bin",
-        "maps/village/T_Trim_Furniture_BaseColor.png"
-      ]
-    },
-    {
-      "id": "Pot_1",
-      "path": "maps/village/Pot_1.gltf",
-      "files": [
-        "maps/village/Pot_1.gltf",
-        "maps/village/Pot_1.bin",
-        "maps/village/T_Trim_Metal_BaseColor.png"
-      ]
-    }
-  ],
-  "villagers": [
-    {
-      "id": "Mage",
-      "path": "villagers/maren.glb",
-      "files": [
-        "villagers/maren.glb"
-      ],
-      "scale": 1.12
-    },
-    {
-      "id": "Barbarian",
-      "path": "villagers/borin.glb",
-      "files": [
-        "villagers/borin.glb"
-      ],
-      "scale": 1.12
-    },
-    {
-      "id": "Rogue_Hooded",
-      "path": "villagers/ilsa.glb",
-      "files": [
-        "villagers/ilsa.glb"
-      ],
-      "scale": 1.12
-    },
-    {
-      "id": "Rogue",
-      "path": "villagers/tam.glb",
-      "files": [
-        "villagers/tam.glb"
-      ],
-      "scale": 1.12
-    }
-  ],
-  "enemies": [
-    {
-      "id": "orc_raider",
-      "path": "foes/orc_raider.glb",
-      "files": [
-        "foes/orc_raider.glb"
-      ]
-    },
-    {
-      "id": "orc_brute",
-      "path": "foes/orc_brute.glb",
-      "files": [
-        "foes/orc_brute.glb"
-      ]
-    },
-    {
-      "id": "dead_man",
-      "path": "foes/dead_man.glb",
-      "files": [
-        "foes/dead_man.glb"
-      ]
-    },
-    {
-      "id": "dead_woman",
-      "path": "foes/dead_woman.glb",
-      "files": [
-        "foes/dead_woman.glb"
-      ]
-    },
-    {
-      "id": "wolf",
-      "path": "foes/wolf.gltf",
-      "files": [
-        "foes/wolf.gltf"
-      ]
-    }
-  ],
-  "weapons": [],
-  "animals": [
-    {
-      "id": "stag",
-      "path": "animals/stag.gltf",
-      "files": [
-        "animals/stag.gltf"
-      ]
-    },
-    {
-      "id": "deer",
-      "path": "animals/deer.gltf",
-      "files": [
-        "animals/deer.gltf"
-      ]
-    },
-    {
-      "id": "cow",
-      "path": "animals/cow.gltf",
-      "files": [
-        "animals/cow.gltf"
-      ]
-    },
-    {
-      "id": "horse",
-      "path": "animals/horse.gltf",
-      "files": [
-        "animals/horse.gltf"
-      ]
-    },
-    {
-      "id": "dog",
-      "path": "animals/dog.gltf",
-      "files": [
-        "animals/dog.gltf"
-      ]
-    },
-    {
-      "id": "fox",
-      "path": "animals/fox.gltf",
-      "files": [
-        "animals/fox.gltf"
-      ]
-    }
-  ]
+ "mapId": "forest",
+ "name": "The Wilds",
+ "version": "9.0.0",
+ "license": "CC0 1.0 (Quaternius Stylized Nature, Medieval Village and Fantasy Props MegaKits; KayKit Adventurers)",
+ "author": "Quaternius, Kay Lousberg",
+ "website": "https://quaternius.com",
+ "models": [
+  {
+   "id": "CommonTree_1",
+   "path": "maps/wilds/CommonTree_1.gltf",
+   "files": [
+    "maps/wilds/CommonTree_1.gltf",
+    "maps/wilds/CommonTree_1.bin",
+    "maps/wilds/Bark_NormalTree.png",
+    "maps/wilds/Leaves_NormalTree_C.png"
+   ],
+   "targetHeight": 7
+  },
+  {
+   "id": "CommonTree_3",
+   "path": "maps/wilds/CommonTree_3.gltf",
+   "files": [
+    "maps/wilds/CommonTree_3.gltf",
+    "maps/wilds/CommonTree_3.bin",
+    "maps/wilds/Bark_NormalTree.png",
+    "maps/wilds/Leaves_NormalTree_C.png"
+   ],
+   "targetHeight": 8.5
+  },
+  {
+   "id": "CommonTree_5",
+   "path": "maps/wilds/CommonTree_5.gltf",
+   "files": [
+    "maps/wilds/CommonTree_5.gltf",
+    "maps/wilds/CommonTree_5.bin",
+    "maps/wilds/Bark_NormalTree.png",
+    "maps/wilds/Leaves_NormalTree_C.png"
+   ],
+   "targetHeight": 6.5
+  },
+  {
+   "id": "Pine_1",
+   "path": "maps/wilds/Pine_1.gltf",
+   "files": [
+    "maps/wilds/Pine_1.gltf",
+    "maps/wilds/Pine_1.bin",
+    "maps/wilds/Bark_NormalTree.png",
+    "maps/wilds/Leaf_Pine_C.png"
+   ],
+   "targetHeight": 8
+  },
+  {
+   "id": "Pine_2",
+   "path": "maps/wilds/Pine_2.gltf",
+   "files": [
+    "maps/wilds/Pine_2.gltf",
+    "maps/wilds/Pine_2.bin",
+    "maps/wilds/Bark_NormalTree.png",
+    "maps/wilds/Leaf_Pine_C.png"
+   ],
+   "targetHeight": 8.5
+  },
+  {
+   "id": "Pine_5",
+   "path": "maps/wilds/Pine_5.gltf",
+   "files": [
+    "maps/wilds/Pine_5.gltf",
+    "maps/wilds/Pine_5.bin",
+    "maps/wilds/Bark_NormalTree.png",
+    "maps/wilds/Leaf_Pine_C.png"
+   ],
+   "targetHeight": 9.5
+  },
+  {
+   "id": "TwistedTree_1",
+   "path": "maps/wilds/TwistedTree_1.gltf",
+   "files": [
+    "maps/wilds/TwistedTree_1.gltf",
+    "maps/wilds/TwistedTree_1.bin",
+    "maps/wilds/Bark_TwistedTree.png",
+    "maps/wilds/Leaves_TwistedTree_C.png"
+   ],
+   "targetHeight": 10
+  },
+  {
+   "id": "TwistedTree_3",
+   "path": "maps/wilds/TwistedTree_3.gltf",
+   "files": [
+    "maps/wilds/TwistedTree_3.gltf",
+    "maps/wilds/TwistedTree_3.bin",
+    "maps/wilds/Bark_TwistedTree.png",
+    "maps/wilds/Leaves_TwistedTree_C.png"
+   ],
+   "targetHeight": 9
+  },
+  {
+   "id": "DeadTree_1",
+   "path": "maps/wilds/DeadTree_1.gltf",
+   "files": [
+    "maps/wilds/DeadTree_1.gltf",
+    "maps/wilds/DeadTree_1.bin",
+    "maps/wilds/Bark_DeadTree.png"
+   ],
+   "targetHeight": 6.5
+  },
+  {
+   "id": "DeadTree_3",
+   "path": "maps/wilds/DeadTree_3.gltf",
+   "files": [
+    "maps/wilds/DeadTree_3.gltf",
+    "maps/wilds/DeadTree_3.bin",
+    "maps/wilds/Bark_DeadTree.png"
+   ],
+   "targetHeight": 8
+  },
+  {
+   "id": "Bush_Common",
+   "path": "maps/wilds/Bush_Common.gltf",
+   "files": [
+    "maps/wilds/Bush_Common.gltf",
+    "maps/wilds/Bush_Common.bin",
+    "maps/wilds/Leaves_TwistedTree_C.png"
+   ],
+   "targetHeight": 1.2
+  },
+  {
+   "id": "Bush_Common_Flowers",
+   "path": "maps/wilds/Bush_Common_Flowers.gltf",
+   "files": [
+    "maps/wilds/Bush_Common_Flowers.gltf",
+    "maps/wilds/Bush_Common_Flowers.bin",
+    "maps/wilds/Leaves_NormalTree_C.png",
+    "maps/wilds/Flowers.png"
+   ],
+   "targetHeight": 1.2
+  },
+  {
+   "id": "Fern_1",
+   "path": "maps/wilds/Fern_1.gltf",
+   "files": [
+    "maps/wilds/Fern_1.gltf",
+    "maps/wilds/Fern_1.bin",
+    "maps/wilds/Leaves.png"
+   ],
+   "targetHeight": 0.8
+  },
+  {
+   "id": "Grass_Common_Short",
+   "path": "maps/wilds/Grass_Common_Short.gltf",
+   "files": [
+    "maps/wilds/Grass_Common_Short.gltf",
+    "maps/wilds/Grass_Common_Short.bin",
+    "maps/wilds/Grass.png"
+   ],
+   "targetHeight": 0.5
+  },
+  {
+   "id": "Grass_Wispy_Tall",
+   "path": "maps/wilds/Grass_Wispy_Tall.gltf",
+   "files": [
+    "maps/wilds/Grass_Wispy_Tall.gltf",
+    "maps/wilds/Grass_Wispy_Tall.bin",
+    "maps/wilds/Grass.png"
+   ],
+   "targetHeight": 0.9
+  },
+  {
+   "id": "Flower_3_Group",
+   "path": "maps/wilds/Flower_3_Group.gltf",
+   "files": [
+    "maps/wilds/Flower_3_Group.gltf",
+    "maps/wilds/Flower_3_Group.bin",
+    "maps/wilds/Leaves.png",
+    "maps/wilds/Flowers.png"
+   ],
+   "targetHeight": 0.8
+  },
+  {
+   "id": "Flower_4_Group",
+   "path": "maps/wilds/Flower_4_Group.gltf",
+   "files": [
+    "maps/wilds/Flower_4_Group.gltf",
+    "maps/wilds/Flower_4_Group.bin",
+    "maps/wilds/Leaves.png",
+    "maps/wilds/Flowers.png"
+   ],
+   "targetHeight": 0.9
+  },
+  {
+   "id": "Mushroom_Common",
+   "path": "maps/wilds/Mushroom_Common.gltf",
+   "files": [
+    "maps/wilds/Mushroom_Common.gltf",
+    "maps/wilds/Mushroom_Common.bin",
+    "maps/wilds/Mushrooms.png"
+   ],
+   "targetHeight": 0.45
+  },
+  {
+   "id": "Mushroom_Laetiporus",
+   "path": "maps/wilds/Mushroom_Laetiporus.gltf",
+   "files": [
+    "maps/wilds/Mushroom_Laetiporus.gltf",
+    "maps/wilds/Mushroom_Laetiporus.bin",
+    "maps/wilds/Mushrooms.png"
+   ],
+   "targetHeight": 0.6
+  },
+  {
+   "id": "Rock_Medium_1",
+   "path": "maps/wilds/Rock_Medium_1.gltf",
+   "files": [
+    "maps/wilds/Rock_Medium_1.gltf",
+    "maps/wilds/Rock_Medium_1.bin",
+    "maps/wilds/Rocks_Diffuse.png"
+   ],
+   "targetHeight": 1.5
+  },
+  {
+   "id": "Rock_Medium_2",
+   "path": "maps/wilds/Rock_Medium_2.gltf",
+   "files": [
+    "maps/wilds/Rock_Medium_2.gltf",
+    "maps/wilds/Rock_Medium_2.bin",
+    "maps/wilds/Rocks_Diffuse.png"
+   ],
+   "targetHeight": 1.1
+  },
+  {
+   "id": "Rock_Medium_3",
+   "path": "maps/wilds/Rock_Medium_3.gltf",
+   "files": [
+    "maps/wilds/Rock_Medium_3.gltf",
+    "maps/wilds/Rock_Medium_3.bin",
+    "maps/wilds/Rocks_Diffuse.png"
+   ],
+   "targetHeight": 2.2
+  },
+  {
+   "id": "Plant_1_Big",
+   "path": "maps/wilds/Plant_1_Big.gltf",
+   "files": [
+    "maps/wilds/Plant_1_Big.gltf",
+    "maps/wilds/Plant_1_Big.bin",
+    "maps/wilds/Leaves.png"
+   ],
+   "targetHeight": 1.3
+  }
+ ],
+ "characters": [
+  {
+   "id": "knight",
+   "name": "Knight",
+   "path": "combat/Knight.glb",
+   "files": [
+    "combat/Knight.glb"
+   ],
+   "show": [
+    "1H_Sword",
+    "Round_Shield"
+   ]
+  },
+  {
+   "id": "mage",
+   "name": "Mage",
+   "path": "combat/Mage.glb",
+   "files": [
+    "combat/Mage.glb"
+   ],
+   "show": [
+    "2H_Staff"
+   ]
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "path": "combat/Rogue.glb",
+   "files": [
+    "combat/Rogue.glb"
+   ],
+   "show": [
+    "Knife",
+    "Knife_Offhand"
+   ]
+  },
+  {
+   "id": "warden",
+   "name": "Warden",
+   "kind": "knight",
+   "attack": "Slash",
+   "scale": 1.15,
+   "path": "heroes/warden.glb",
+   "files": [
+    "heroes/warden.glb"
+   ],
+   "show": []
+  },
+  {
+   "id": "seer",
+   "name": "Seer",
+   "kind": "mage",
+   "attack": "Cast",
+   "scale": 1.15,
+   "path": "heroes/seer.glb",
+   "files": [
+    "heroes/seer.glb"
+   ],
+   "show": []
+  },
+  {
+   "id": "stalker",
+   "name": "Stalker",
+   "kind": "rogue",
+   "attack": "Slash",
+   "scale": 1.15,
+   "path": "heroes/stalker.glb",
+   "files": [
+    "heroes/stalker.glb"
+   ],
+   "show": []
+  }
+ ],
+ "village": [
+  {
+   "id": "Wall_Plaster_Straight",
+   "path": "maps/village/Wall_Plaster_Straight.gltf",
+   "files": [
+    "maps/village/Wall_Plaster_Straight.gltf",
+    "maps/village/Wall_Plaster_Straight.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Wall_Plaster_Window_Wide_Round",
+   "path": "maps/village/Wall_Plaster_Window_Wide_Round.gltf",
+   "files": [
+    "maps/village/Wall_Plaster_Window_Wide_Round.gltf",
+    "maps/village/Wall_Plaster_Window_Wide_Round.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png",
+    "maps/village/T_Brick_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Wall_Plaster_Door_Round",
+   "path": "maps/village/Wall_Plaster_Door_Round.gltf",
+   "files": [
+    "maps/village/Wall_Plaster_Door_Round.gltf",
+    "maps/village/Wall_Plaster_Door_Round.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png",
+    "maps/village/T_RockTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Wall_UnevenBrick_Straight",
+   "path": "maps/village/Wall_UnevenBrick_Straight.gltf",
+   "files": [
+    "maps/village/Wall_UnevenBrick_Straight.gltf",
+    "maps/village/Wall_UnevenBrick_Straight.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png",
+    "maps/village/T_UnevenBrick_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Wall_UnevenBrick_Window_Wide_Round",
+   "path": "maps/village/Wall_UnevenBrick_Window_Wide_Round.gltf",
+   "files": [
+    "maps/village/Wall_UnevenBrick_Window_Wide_Round.gltf",
+    "maps/village/Wall_UnevenBrick_Window_Wide_Round.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png",
+    "maps/village/T_UnevenBrick_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Wall_UnevenBrick_Door_Round",
+   "path": "maps/village/Wall_UnevenBrick_Door_Round.gltf",
+   "files": [
+    "maps/village/Wall_UnevenBrick_Door_Round.gltf",
+    "maps/village/Wall_UnevenBrick_Door_Round.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png",
+    "maps/village/T_UnevenBrick_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Wall_Plaster_WoodGrid",
+   "path": "maps/village/Wall_Plaster_WoodGrid.gltf",
+   "files": [
+    "maps/village/Wall_Plaster_WoodGrid.gltf",
+    "maps/village/Wall_Plaster_WoodGrid.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Corner_Exterior_Wood",
+   "path": "maps/village/Corner_Exterior_Wood.gltf",
+   "files": [
+    "maps/village/Corner_Exterior_Wood.gltf",
+    "maps/village/Corner_Exterior_Wood.bin",
+    "maps/village/T_WoodTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "DoorFrame_Round_WoodDark",
+   "path": "maps/village/DoorFrame_Round_WoodDark.gltf",
+   "files": [
+    "maps/village/DoorFrame_Round_WoodDark.gltf",
+    "maps/village/DoorFrame_Round_WoodDark.bin",
+    "maps/village/T_WoodTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Door_1_Round",
+   "path": "maps/village/Door_1_Round.gltf",
+   "files": [
+    "maps/village/Door_1_Round.gltf",
+    "maps/village/Door_1_Round.bin",
+    "maps/village/T_WoodTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Window_Wide_Round1",
+   "path": "maps/village/Window_Wide_Round1.gltf",
+   "files": [
+    "maps/village/Window_Wide_Round1.gltf",
+    "maps/village/Window_Wide_Round1.bin",
+    "maps/village/T_WoodTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Floor_WoodLight",
+   "path": "maps/village/Floor_WoodLight.gltf",
+   "files": [
+    "maps/village/Floor_WoodLight.gltf",
+    "maps/village/Floor_WoodLight.bin",
+    "maps/village/T_WoodTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Floor_UnevenBrick",
+   "path": "maps/village/Floor_UnevenBrick.gltf",
+   "files": [
+    "maps/village/Floor_UnevenBrick.gltf",
+    "maps/village/Floor_UnevenBrick.bin",
+    "maps/village/T_UnevenBrick_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Roof_RoundTiles_4x4",
+   "path": "maps/village/Roof_RoundTiles_4x4.gltf",
+   "files": [
+    "maps/village/Roof_RoundTiles_4x4.gltf",
+    "maps/village/Roof_RoundTiles_4x4.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_RoundTiles_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Roof_RoundTiles_4x6",
+   "path": "maps/village/Roof_RoundTiles_4x6.gltf",
+   "files": [
+    "maps/village/Roof_RoundTiles_4x6.gltf",
+    "maps/village/Roof_RoundTiles_4x6.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_RoundTiles_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Roof_RoundTiles_6x6",
+   "path": "maps/village/Roof_RoundTiles_6x6.gltf",
+   "files": [
+    "maps/village/Roof_RoundTiles_6x6.gltf",
+    "maps/village/Roof_RoundTiles_6x6.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_RoundTiles_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Roof_RoundTiles_6x8",
+   "path": "maps/village/Roof_RoundTiles_6x8.gltf",
+   "files": [
+    "maps/village/Roof_RoundTiles_6x8.gltf",
+    "maps/village/Roof_RoundTiles_6x8.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_RoundTiles_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Roof_Front_Brick4",
+   "path": "maps/village/Roof_Front_Brick4.gltf",
+   "files": [
+    "maps/village/Roof_Front_Brick4.gltf",
+    "maps/village/Roof_Front_Brick4.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Roof_Front_Brick6",
+   "path": "maps/village/Roof_Front_Brick6.gltf",
+   "files": [
+    "maps/village/Roof_Front_Brick6.gltf",
+    "maps/village/Roof_Front_Brick6.bin",
+    "maps/village/T_WoodTrim_BaseColor.png",
+    "maps/village/T_Plaster_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Prop_Chimney",
+   "path": "maps/village/Prop_Chimney.gltf",
+   "files": [
+    "maps/village/Prop_Chimney.gltf",
+    "maps/village/Prop_Chimney.bin",
+    "maps/village/T_RockTrim_BaseColor.png",
+    "maps/village/T_Brick_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Prop_Wagon",
+   "path": "maps/village/Prop_Wagon.gltf",
+   "files": [
+    "maps/village/Prop_Wagon.gltf",
+    "maps/village/Prop_Wagon.bin",
+    "maps/village/T_WoodTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Prop_WoodenFence_Single",
+   "path": "maps/village/Prop_WoodenFence_Single.gltf",
+   "files": [
+    "maps/village/Prop_WoodenFence_Single.gltf",
+    "maps/village/Prop_WoodenFence_Single.bin",
+    "maps/village/T_WoodTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Prop_Crate",
+   "path": "maps/village/Prop_Crate.gltf",
+   "files": [
+    "maps/village/Prop_Crate.gltf",
+    "maps/village/Prop_Crate.bin",
+    "maps/village/T_WoodTrim_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Bed_Twin1",
+   "path": "maps/village/Bed_Twin1.gltf",
+   "files": [
+    "maps/village/Bed_Twin1.gltf",
+    "maps/village/Bed_Twin1.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Cloth_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Table_Large",
+   "path": "maps/village/Table_Large.gltf",
+   "files": [
+    "maps/village/Table_Large.gltf",
+    "maps/village/Table_Large.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Chair_1",
+   "path": "maps/village/Chair_1.gltf",
+   "files": [
+    "maps/village/Chair_1.gltf",
+    "maps/village/Chair_1.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Stool",
+   "path": "maps/village/Stool.gltf",
+   "files": [
+    "maps/village/Stool.gltf",
+    "maps/village/Stool.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Bench",
+   "path": "maps/village/Bench.gltf",
+   "files": [
+    "maps/village/Bench.gltf",
+    "maps/village/Bench.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Bookcase_2",
+   "path": "maps/village/Bookcase_2.gltf",
+   "files": [
+    "maps/village/Bookcase_2.gltf",
+    "maps/village/Bookcase_2.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Cabinet",
+   "path": "maps/village/Cabinet.gltf",
+   "files": [
+    "maps/village/Cabinet.gltf",
+    "maps/village/Cabinet.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Chest_Wood",
+   "path": "maps/village/Chest_Wood.gltf",
+   "files": [
+    "maps/village/Chest_Wood.gltf",
+    "maps/village/Chest_Wood.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Barrel",
+   "path": "maps/village/Barrel.gltf",
+   "files": [
+    "maps/village/Barrel.gltf",
+    "maps/village/Barrel.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Barrel_Apples",
+   "path": "maps/village/Barrel_Apples.gltf",
+   "files": [
+    "maps/village/Barrel_Apples.gltf",
+    "maps/village/Barrel_Apples.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Props_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Cauldron",
+   "path": "maps/village/Cauldron.gltf",
+   "files": [
+    "maps/village/Cauldron.gltf",
+    "maps/village/Cauldron.bin",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Anvil_Log",
+   "path": "maps/village/Anvil_Log.gltf",
+   "files": [
+    "maps/village/Anvil_Log.gltf",
+    "maps/village/Anvil_Log.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Props_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Workbench",
+   "path": "maps/village/Workbench.gltf",
+   "files": [
+    "maps/village/Workbench.gltf",
+    "maps/village/Workbench.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "WeaponStand",
+   "path": "maps/village/WeaponStand.gltf",
+   "files": [
+    "maps/village/WeaponStand.gltf",
+    "maps/village/WeaponStand.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Stall_Empty",
+   "path": "maps/village/Stall_Empty.gltf",
+   "files": [
+    "maps/village/Stall_Empty.gltf",
+    "maps/village/Stall_Empty.bin",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Cloth_BaseColor.png"
+   ]
+  },
+  {
+   "id": "FarmCrate_Apple",
+   "path": "maps/village/FarmCrate_Apple.gltf",
+   "files": [
+    "maps/village/FarmCrate_Apple.gltf",
+    "maps/village/FarmCrate_Apple.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Props_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Nightstand_Shelf",
+   "path": "maps/village/Nightstand_Shelf.gltf",
+   "files": [
+    "maps/village/Nightstand_Shelf.gltf",
+    "maps/village/Nightstand_Shelf.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png"
+   ]
+  },
+  {
+   "id": "CandleStick_Triple",
+   "path": "maps/village/CandleStick_Triple.gltf",
+   "files": [
+    "maps/village/CandleStick_Triple.gltf",
+    "maps/village/CandleStick_Triple.bin",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Props_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Mug",
+   "path": "maps/village/Mug.gltf",
+   "files": [
+    "maps/village/Mug.gltf",
+    "maps/village/Mug.bin",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Furniture_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Table_Plate",
+   "path": "maps/village/Table_Plate.gltf",
+   "files": [
+    "maps/village/Table_Plate.gltf",
+    "maps/village/Table_Plate.bin",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Bag",
+   "path": "maps/village/Bag.gltf",
+   "files": [
+    "maps/village/Bag.gltf",
+    "maps/village/Bag.bin",
+    "maps/village/T_Trim_Cloth_BaseColor.png",
+    "maps/village/T_Trim_Furniture_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Lantern_Wall",
+   "path": "maps/village/Lantern_Wall.gltf",
+   "files": [
+    "maps/village/Lantern_Wall.gltf",
+    "maps/village/Lantern_Wall.bin",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Bucket_Wooden_1",
+   "path": "maps/village/Bucket_Wooden_1.gltf",
+   "files": [
+    "maps/village/Bucket_Wooden_1.gltf",
+    "maps/village/Bucket_Wooden_1.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Crate_Wooden",
+   "path": "maps/village/Crate_Wooden.gltf",
+   "files": [
+    "maps/village/Crate_Wooden.gltf",
+    "maps/village/Crate_Wooden.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "FarmCrate_Carrot",
+   "path": "maps/village/FarmCrate_Carrot.gltf",
+   "files": [
+    "maps/village/FarmCrate_Carrot.gltf",
+    "maps/village/FarmCrate_Carrot.bin",
+    "maps/village/T_Trim_Props_BaseColor.png",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Dummy",
+   "path": "maps/village/Dummy.gltf",
+   "files": [
+    "maps/village/Dummy.gltf",
+    "maps/village/Dummy.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Cloth_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Stall_Cart_Empty",
+   "path": "maps/village/Stall_Cart_Empty.gltf",
+   "files": [
+    "maps/village/Stall_Cart_Empty.gltf",
+    "maps/village/Stall_Cart_Empty.bin",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Cloth_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Banner_1",
+   "path": "maps/village/Banner_1.gltf",
+   "files": [
+    "maps/village/Banner_1.gltf",
+    "maps/village/Banner_1.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png",
+    "maps/village/T_Trim_Metal_BaseColor.png",
+    "maps/village/T_Trim_Cloth_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Rope_1",
+   "path": "maps/village/Rope_1.gltf",
+   "files": [
+    "maps/village/Rope_1.gltf",
+    "maps/village/Rope_1.bin",
+    "maps/village/T_Trim_Furniture_BaseColor.png"
+   ]
+  },
+  {
+   "id": "Pot_1",
+   "path": "maps/village/Pot_1.gltf",
+   "files": [
+    "maps/village/Pot_1.gltf",
+    "maps/village/Pot_1.bin",
+    "maps/village/T_Trim_Metal_BaseColor.png"
+   ]
+  }
+ ],
+ "villagers": [
+  {
+   "id": "Mage",
+   "path": "villagers/maren.glb",
+   "files": [
+    "villagers/maren.glb"
+   ],
+   "scale": 1.12
+  },
+  {
+   "id": "Barbarian",
+   "path": "villagers/borin.glb",
+   "files": [
+    "villagers/borin.glb"
+   ],
+   "scale": 1.12
+  },
+  {
+   "id": "Rogue_Hooded",
+   "path": "villagers/ilsa.glb",
+   "files": [
+    "villagers/ilsa.glb"
+   ],
+   "scale": 1.12
+  },
+  {
+   "id": "Rogue",
+   "path": "villagers/tam.glb",
+   "files": [
+    "villagers/tam.glb"
+   ],
+   "scale": 1.12
+  },
+  {
+   "id": "Sylwen",
+   "path": "villagers/sylwen.glb",
+   "files": [
+    "villagers/sylwen.glb"
+   ],
+   "scale": 1.12
+  },
+  {
+   "id": "Ghol",
+   "path": "villagers/ghol.glb",
+   "files": [
+    "villagers/ghol.glb"
+   ],
+   "scale": 1.12
+  },
+  {
+   "id": "Arel",
+   "path": "villagers/arel.glb",
+   "files": [
+    "villagers/arel.glb"
+   ],
+   "scale": 1.12
+  },
+  {
+   "id": "Nessa",
+   "path": "villagers/nessa.glb",
+   "files": [
+    "villagers/nessa.glb"
+   ],
+   "scale": 1.12
+  },
+  {
+   "id": "Cobb",
+   "path": "villagers/cobb.glb",
+   "files": [
+    "villagers/cobb.glb"
+   ],
+   "scale": 1.12
+  }
+ ],
+ "enemies": [
+  {
+   "id": "orc_raider",
+   "path": "foes/orc_raider.glb",
+   "files": [
+    "foes/orc_raider.glb"
+   ]
+  },
+  {
+   "id": "orc_brute",
+   "path": "foes/orc_brute.glb",
+   "files": [
+    "foes/orc_brute.glb"
+   ]
+  },
+  {
+   "id": "dead_man",
+   "path": "foes/dead_man.glb",
+   "files": [
+    "foes/dead_man.glb"
+   ]
+  },
+  {
+   "id": "dead_woman",
+   "path": "foes/dead_woman.glb",
+   "files": [
+    "foes/dead_woman.glb"
+   ]
+  },
+  {
+   "id": "wolf",
+   "path": "foes/wolf.gltf",
+   "files": [
+    "foes/wolf.gltf"
+   ]
+  }
+ ],
+ "weapons": [],
+ "animals": [
+  {
+   "id": "stag",
+   "path": "animals/stag.gltf",
+   "files": [
+    "animals/stag.gltf"
+   ]
+  },
+  {
+   "id": "deer",
+   "path": "animals/deer.gltf",
+   "files": [
+    "animals/deer.gltf"
+   ]
+  },
+  {
+   "id": "cow",
+   "path": "animals/cow.gltf",
+   "files": [
+    "animals/cow.gltf"
+   ]
+  },
+  {
+   "id": "horse",
+   "path": "animals/horse.gltf",
+   "files": [
+    "animals/horse.gltf"
+   ]
+  },
+  {
+   "id": "dog",
+   "path": "animals/dog.gltf",
+   "files": [
+    "animals/dog.gltf"
+   ]
+  },
+  {
+   "id": "fox",
+   "path": "animals/fox.gltf",
+   "files": [
+    "animals/fox.gltf"
+   ]
+  }
+ ]
 }
