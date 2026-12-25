@@ -767,6 +767,88 @@
         "maps/village/Lantern_Wall.bin",
         "maps/village/T_Trim_Metal_BaseColor.png"
       ]
+    },
+    {
+      "id": "Bucket_Wooden_1",
+      "path": "maps/village/Bucket_Wooden_1.gltf",
+      "files": [
+        "maps/village/Bucket_Wooden_1.gltf",
+        "maps/village/Bucket_Wooden_1.bin",
+        "maps/village/T_Trim_Furniture_BaseColor.png",
+        "maps/village/T_Trim_Metal_BaseColor.png"
+      ]
+    },
+    {
+      "id": "Crate_Wooden",
+      "path": "maps/village/Crate_Wooden.gltf",
+      "files": [
+        "maps/village/Crate_Wooden.gltf",
+        "maps/village/Crate_Wooden.bin",
+        "maps/village/T_Trim_Furniture_BaseColor.png",
+        "maps/village/T_Trim_Metal_BaseColor.png"
+      ]
+    },
+    {
+      "id": "FarmCrate_Carrot",
+      "path": "maps/village/FarmCrate_Carrot.gltf",
+      "files": [
+        "maps/village/FarmCrate_Carrot.gltf",
+        "maps/village/FarmCrate_Carrot.bin",
+        "maps/village/T_Trim_Props_BaseColor.png",
+        "maps/village/T_Trim_Furniture_BaseColor.png",
+        "maps/village/T_Trim_Metal_BaseColor.png"
+      ]
+    },
+    {
+      "id": "Dummy",
+      "path": "maps/village/Dummy.gltf",
+      "files": [
+        "maps/village/Dummy.gltf",
+        "maps/village/Dummy.bin",
+        "maps/village/T_Trim_Furniture_BaseColor.png",
+        "maps/village/T_Trim_Metal_BaseColor.png",
+        "maps/village/T_Trim_Cloth_BaseColor.png"
+      ]
+    },
+    {
+      "id": "Stall_Cart_Empty",
+      "path": "maps/village/Stall_Cart_Empty.gltf",
+      "files": [
+        "maps/village/Stall_Cart_Empty.gltf",
+        "maps/village/Stall_Cart_Empty.bin",
+        "maps/village/T_Trim_Metal_BaseColor.png",
+        "maps/village/T_Trim_Furniture_BaseColor.png",
+        "maps/village/T_Trim_Cloth_BaseColor.png"
+      ]
+    },
+    {
+      "id": "Banner_1",
+      "path": "maps/village/Banner_1.gltf",
+      "files": [
+        "maps/village/Banner_1.gltf",
+        "maps/village/Banner_1.bin",
+        "maps/village/T_Trim_Furniture_BaseColor.png",
+        "maps/village/T_Trim_Metal_BaseColor.png",
+        "maps/village/T_Trim_Cloth_BaseColor.png"
+      ]
+    },
+    {
+      "id": "Rope_1",
+      "path": "maps/village/Rope_1.gltf",
+      "files": [
+        "maps/village/Rope_1.gltf",
+        "maps/village/Rope_1.bin",
+        "maps/village/T_Trim_Furniture_BaseColor.png"
+      ]
+    },
+    {
+      "id": "Pot_1",
+      "path": "maps/village/Pot_1.gltf",
+      "files": [
+        "maps/village/Pot_1.gltf",
+        "maps/village/Pot_1.bin",
+        "maps/village/T_Trim_Metal_BaseColor.png"
+      ]
     }
   ],
   "villagers": [
@@ -840,5 +922,49 @@
       ]
     }
   ],
-  "weapons": []
+  "weapons": [],
+  "animals": [
+    {
+      "id": "stag",
+      "path": "animals/stag.gltf",
+      "files": [
+        "animals/stag.gltf"
+      ]
+    },
+    {
+      "id": "deer",
+      "path": "animals/deer.gltf",
+      "files": [
+        "animals/deer.gltf"
+      ]
+    },
+    {
+      "id": "cow",
+      "path": "animals/cow.gltf",
+      "files": [
+        "animals/cow.gltf"
+      ]
+    },
+    {
+      "id": "horse",
+      "path": "animals/horse.gltf",
+      "files": [
+        "animals/horse.gltf"
+      ]
+    },
+    {
+      "id": "dog",
+      "path": "animals/dog.gltf",
+      "files": [
+        "animals/dog.gltf"
+      ]
+    },
+    {
+      "id": "fox",
+      "path": "animals/fox.gltf",
+      "files": [
+        "animals/fox.gltf"
+      ]
+    }
+  ]
 }
